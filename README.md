@@ -5,7 +5,7 @@
 - 网络延迟（Latency）
 - 下载速度（Download Throughput）
 - 上传速度（Upload Throughput）
-
+![](https://xinhaojin.github.io/picx-images-hosting/20250919/image.7eh4z1uy2r.webp)
 ## 系统架构
 
 ### 前端架构
